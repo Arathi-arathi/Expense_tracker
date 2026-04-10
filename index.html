@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Smart Expense Tracker</h1>
+</div>
+
+<!-- Add Expense -->
+<div>
+    <input type="text" id="desc" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount">
+    <input type="date" id="date">
+
+    <select id="type">
+    <option value="expense">Expense</option>
+    <option value="income">Income</option>
+</select>
+
+<select id="category">
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Shopping</option>
+    <option>Salary</option>
+</select>
+
+    <button onclick="addExpense()">➕ Add</button>
+</div>
+
+<!-- Budget -->
+<div>
+    <input type="number" id="budget" placeholder="Set Monthly Budget">
+    <button onclick="setBudget()">Set Budget</button>
+</div>
+
+<div class="summary">
+    <h2>Total Balance: ₹<span id="total">0</span></h2>
+    <h3 id="status"></h3>
+</div>
+
+<!-- Search -->
+<input type="text" id="search" placeholder="Search..." onkeyup="searchExpense()">
+
+<ul id="list"></ul>
+
+<!-- Chart -->
+<div class="chart-container">
+    <canvas id="chart"></canvas>
+    <canvas id="incomeChart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
